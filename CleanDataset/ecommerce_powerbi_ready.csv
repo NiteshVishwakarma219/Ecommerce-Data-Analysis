@@ -1,0 +1,11 @@
+order_id,product_id,product_category_name,product_name,customer_id,order_purchase_timestamp,payment_value,payment_type,customer_state
+O1,P1,electronics,Smartphone,C1,2025-01-05,200,credit_card,SP
+O2,P2,furniture,Sofa,C2,2025-01-12,150,boleto,RJ
+O3,P3,toys,Lego,C3,2025-02-03,300,credit_card,MG
+O4,P1,electronics,Smartphone,C1,2025-02-15,250,voucher,SP
+O5,P4,clothing,T-Shirt,C4,2025-03-01,400,credit_card,SP
+O6,P5,sports,Football,C5,2025-03-05,100,boleto,RS
+O7,P2,furniture,Sofa,C2,2025-03-07,350,voucher,RJ
+O8,P3,toys,Lego,C3,2025-03-12,200,credit_card,MG
+O9,P1,electronics,Smartphone,C6,2025-04-01,450,credit_card,PR
+O10,P4,clothing,T-Shirt,C7,2025-04-05,300,boleto,BA
